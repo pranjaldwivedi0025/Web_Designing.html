@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Product Details</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fafafa;
+            color: #142e46;
+        }
+
+        header {
+            background-color: #131a22;
+            color: white;
+            padding: 12px 15px;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            padding: 8px 15px;
+            color: #435c70;
+        }
+
+        nav {
+            background-color: #4a6b15;
+            padding: 10px 15px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #26127c;
+        }
+
+        .product {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            margin: 25px 15px;
+            padding: 25px;
+            border: 2px solid #c2d5e8;
+            border-radius: 12px;
+        }
+
+        /* Laptop Image */
+
+        .laptop {
+            width: 42%;
+            max-width: 380px;
+            text-align: center;
+        }
+
+        .laptop img {
+            width: 100%;
+            height: 220px;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        /* Product Details */
+
+        .details {
+            flex: 1;
+        }
+
+        .details h2 {
+            font-size: 26px;
+            margin-bottom: 12px;
+        }
+
+        .description {
+            font-size: 16px;
+            margin-bottom: 22px;
+        }
+
+        .details h3 {
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            padding-left: 24px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .old-price {
+            color: #777;
+            text-decoration: line-through;
+            margin-top: 12px;
+        }
+
+        .purchase {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .price {
+            font-size: 26px;
+            font-weight: bold;
+            color: #d63030;
+        }
+
+        button {
+            border: none;
+            border-radius: 7px;
+            color: white;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+
+        .buy {
+            background-color: #1674d5;
+        }
+
+        .buy:hover {
+            background-color: #0b56a8;
+        }
+
+        .cart {
+            background-color: #e8890b;
+        }
+
+        .cart:hover {
+            background-color: #bd6900;
+        }
+
+        .support {
+            margin: 15px;
+            padding: 15px;
+        }
+
+        @media (max-width: 700px) {
+            .product {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 15px;
+            }
+
+            .laptop {
+                width: 100%;
+                max-width: none;
+            }
+
+            header h1 {
+                font-size: 22px;
+            }
+
+            nav {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+        <h1>TechStore &nbsp; | &nbsp; Product Details</h1>
+    </header>
+
+    <p class="subtitle">
+        Explore specifications and offers on our latest devices.
+    </p>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#product">Products</a>
+        <a href="#price">Offers</a>
+        <a href="#support">Support</a>
+    </nav>
+
+    <main class="product" id="product">
+
+        <div class="laptop">
+            <img
+                src="https://upload.wikimedia.org/wikipedia/commons/7/73/Dell_Laptop.jpg"
+                alt="Dell laptop">
+        </div>
+
+        <div class="details">
+
+            <h2>UltraBook Pro 14</h2>
+
+            <p class="description">
+                Lightweight performance laptop
+            </p>
+
+            <h3>Specifications</h3>
+
+            <ul>
+                <li>16 GB RAM | 512 GB SSD</li>
+                <li>16-inch Full HD display</li>
+                <li>Long battery life</li>
+                <li>1-year manufacturer warranty</li>
+            </ul>
+
+            <p class="old-price">₹95,999</p>
+
+            <div class="purchase" id="price">
+
+                <span class="price">₹77,999</span>
+
+                <button class="buy"
+                    onclick="alert('Product selected for purchase!')">
+                    Buy Now
+                </button>
+
+                <button class="cart"
+                    onclick="alert('Product added to cart!')">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <section class="support" id="support">
+        <h3>Customer Support</h3>
+        <p>Email: pranjaldwivedi017@gmail.com</p>
+    </section>
+       
+    <h4 align="right">PRANJAL DWIVEDI</h4>
+    <h4 align="right">2026B01010580</h4>
+</body>
+</html>
